@@ -1,0 +1,94 @@
+{
+  "version": "7",
+  "review_status": "needs_review",
+  "excluded_spike_voxels": 3,
+  "voxel_counts": {
+    "Outside / padding": 53518276,
+    "Internal air / sinus candidates": 475762,
+    "Nasal mucosa": 341162,
+    "Cribriform / skull bone": 3199755,
+    "Brain / olfactory bulb / CSF": 9549539,
+    "Orbit / eye": 390504,
+    "Other / unresolved": 8022474
+  },
+  "roof_slice": 120,
+  "roof_source": "estimated from CT",
+  "bounds": [
+    {
+      "label": 2,
+      "corners": [
+        [
+          2,
+          48,
+          183
+        ],
+        [
+          120,
+          252,
+          327
+        ]
+      ],
+      "source": "automatic"
+    },
+    {
+      "label": 4,
+      "corners": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          287,
+          511,
+          511
+        ]
+      ],
+      "source": "automatic"
+    },
+    {
+      "label": 5,
+      "corners": [
+        [
+          50,
+          81,
+          150
+        ],
+        [
+          110,
+          186,
+          228
+        ]
+      ],
+      "source": "automatic"
+    },
+    {
+      "label": 5,
+      "corners": [
+        [
+          50,
+          81,
+          282
+        ],
+        [
+          110,
+          186,
+          360
+        ]
+      ],
+      "source": "automatic"
+    }
+  ],
+  "nasal_guard": [
+    [
+      0,
+      0,
+      216
+    ],
+    [
+      120,
+      231,
+      294
+    ]
+  ]
+}

@@ -1,0 +1,10 @@
+data/
+outputs/
+*.nrrd
+*.nhdr
+*.dcm
+*.zip
+__pycache__/
+*.pyc
+.venv/
+.env
