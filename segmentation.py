@@ -1,7 +1,8 @@
 import matplotlib.pyplot as plt
 import numpy as np
 import SimpleITK as sitk
-from pathlib import Path
+import scipy.ndimage as nd 
+import scipy as sci
 
 #calculates the percent of a number in an array
 #for calcualted the amount of a scan is a specific part (bone,air,blood,etc)
@@ -24,8 +25,6 @@ nanMask = np.isnan(scanArray)
 mask[nanMask] = 1
 nancheck = mask.__eq__(1)
 
-tissueMask = np.logical_and(scanArray >= 40, scanArray <= 80)
-mask[tissueMask] = 2
 
 boneMask = np.logical_and(scanArray >= 400, scanArray <= 3000)
 mask[boneMask] = 4
@@ -33,6 +32,9 @@ mask[boneMask] = 4
 airMask = np.logical_and(scanArray >= -1024, scanArray <= -230)
 mask[airMask] = 3
 
+#needs to be last of the masks
+tissueMask = mask.__eq__(0)
+mask[tissueMask] = 2
 unclassifiedCheck = mask.__eq__(0)
 
 #average of each part
@@ -44,7 +46,7 @@ print(averagePercent(nancheck))
 
 
 #display a layer from 0-287
-image = plt.imshow(mask[50],vmin = 0.0, vmax= 4.0)
+image = plt.imshow(mask[200],vmin = 0.0, vmax= 4.0)
 cbar = plt.colorbar(image)
 cbar.set_ticks([0,1,2,3,4], labels=["Unclassified", "NAN", "Tissue", "Air", "Bone"])
 plt.show()
