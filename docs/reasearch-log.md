@@ -1,4 +1,4 @@
-## Day [1] — [12/25/26]
+## Development Session [1] — [12/25/26]
 
 **Time spent:** [3 hours]
 
@@ -52,7 +52,7 @@
 ---
 
 
-## Development Session [1] — [12/28/26]
+## Development Session [2] — [12/28/26]
 
 **Version:** V0.1
 
