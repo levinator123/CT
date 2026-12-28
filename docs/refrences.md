@@ -21,8 +21,6 @@
   - Image loading
   - NumPy array conversion
 
-## Research Papers
-
-## Datasets
-
-## Other Resources
+### Matplotlib
+- **Documentation:** https://matplotlib.org/stable/
+- **Purpose:** Visualization of CT slices and segmentation masks, including color mapping and labeled colorbars.
