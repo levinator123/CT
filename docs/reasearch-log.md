@@ -60,7 +60,7 @@
 
 **Status:** Completed
 
-**Time spent:** [2.5 hours]
+**Time spent:** [4 hours]
 
 ### Objectives
 - [x] Create a separate classification array while preserving the original CT data.
