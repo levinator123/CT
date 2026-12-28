@@ -19,13 +19,13 @@
 | Image dimensions (X, Y, Z) | 512 × 512 × 288 |
 | Minimum HU | -1024 |
 | Maximum HU | 3071 |
-| NaN percentage | 21.27% |
+| NaN percentage | 21.27533% |
 
 ### Problems Encountered
 
 #### Problem 1
 - **Problem:** could not get the scan to display using matlib
-- **Cause:** I was trying to display a 3d image when it could only take a 2d one
+- **Cause:** I was trying to display a 3d scan that I was giving it
 - **Solution:** I converted the 3d scan from simpleIDK into a numpy array and then displayed a single slice of the 3d image
 
 #### Problem 2
